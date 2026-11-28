@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gestion des produits</string>
+    <string name="login_title">Connexion</string>
+    <string name="username">Identifiant</string>
+    <string name="password">Mot de passe</string>
+    <string name="sign_in">Se connecter</string>
+    <string name="required_field">Ce champ est obligatoire.</string>
+    <string name="add_product">Ajouter un produit</string>
+    <string name="product_title">Titre</string>
+    <string name="product_price">Prix</string>
+    <string name="choose_image">Choisir une image</string>
+    <string name="image_preview">Aperçu de l’image du produit</string>
+    <string name="image_required">Choisissez une image.</string>
+    <string name="invalid_price">Saisissez un prix positif ou nul.</string>
+    <string name="cancel">Cancel</string>
+    <string name="create">Create</string>
+    <string name="product_created">Produit créé</string>
+    <string name="product_summary">N° %1$d\nTitre : %2$s\nPrix : %3$.2f</string>
+</resources>
